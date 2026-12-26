@@ -2,6 +2,14 @@
 
 chocolate doom ported to the canon eos 100d (rebel sl1) DSLR camera as standalone magic lantern `.mo` modules.
 
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=l4oaHzyOWMM">
+    <img src="https://img.youtube.com/vi/l4oaHzyOWMM/maxresdefault.jpg" alt="Chocolate Doom for the Canon EOS 100D - proof, gameplay and installation tutorial" width="640" />
+  </a>
+  <p><sub>Watch the demo &amp; module setup on YouTube (<code>l4oaHzyOWMM</code>)</sub></p>
+</div>
+
+
 ## features
 - runs as drop-in magic lantern `.mo` modules (no custom `autoexec.bin` replacement needed)
 - includes two builds:
