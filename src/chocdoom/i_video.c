@@ -70,7 +70,6 @@ static void tap_key(int doom_key)
     D_PostEvent(&ev);
 }
 
-/* 100 percent verified canon digic 5 palette for cdoom_cl */
 static const struct { uint8_t idx, r, g, b; } digic5_base[] = {
     { 0x01, 255, 255, 255 },
     { 0x02,   0,   0,   0 },
@@ -104,19 +103,18 @@ int I_GetPaletteIndex(int r, int g, int b)
         int dg = g - digic5_base[i].g;
         int db = b - digic5_base[i].b;
         int diff = dr * dr * 3 + dg * dg * 3 + db * db * 3;
-        if (digic5_base[i].idx == 23)        diff = (diff * 155) / 100;
-        else if (digic5_base[i].idx == 0x0F) diff = (diff * 25) / 100;
-        else if (digic5_base[i].idx == 0x01) diff = (diff * 41) / 100;
-        else if (digic5_base[i].idx == 0x09) diff = (diff * 22) / 100;
+        if (digic5_base[i].idx == 23)        diff = (diff * 85) / 100;
         else if (digic5_base[i].idx == 0x0B) diff = (diff * 45) / 100;
-        else if (digic5_base[i].idx == 0x05 || digic5_base[i].idx == 24 || digic5_base[i].idx == 25) diff = (diff * 48) / 100;
+        else if (digic5_base[i].idx == 0x0F) diff = (diff * 85) / 100;
+        else if (digic5_base[i].idx == 21 || digic5_base[i].idx == 22) diff = (diff * 115) / 100;
         else if (digic5_base[i].idx == 0x08) diff = (diff * 55) / 100;
-        else if (digic5_base[i].idx == 0x13) diff = (diff * 110) / 100;
+        else if (digic5_base[i].idx == 0x09) diff = (diff * 22) / 100;
+        else if (digic5_base[i].idx == 0x05 || digic5_base[i].idx == 24 || digic5_base[i].idx == 25) diff = (diff * 48) / 100;
+        else if (digic5_base[i].idx == 0x06 || digic5_base[i].idx == 0x07) diff = (diff * 110) / 100;
+        else if (digic5_base[i].idx == 0x13) diff = (diff * 95) / 100;
         else if (digic5_base[i].idx == 0x02) diff = (diff * 52) / 100;
         else if (digic5_base[i].idx == 0x26) diff = (diff * 80) / 100;
         else if (digic5_base[i].idx == 0x0C) diff = (diff * 85) / 100;
-        else if (digic5_base[i].idx == 0x06 || digic5_base[i].idx == 0x07) diff = (diff * 110) / 100;
-        else if (digic5_base[i].idx == 21 || digic5_base[i].idx == 22) diff = (diff * 115) / 100;
         if (diff < best_diff)
         {
             best_diff = diff;
@@ -132,7 +130,7 @@ int I_GetPaletteIndex(int r, int g, int b)
         int dg = g - lum;
         int db = b - lum;
         int diff = dr * dr * 3 + dg * dg * 3 + db * db * 3;
-        diff = (diff * 72) / 100;
+        if (idx >= 60) diff = (diff * 125) / 100;
         if (diff < best_diff)
         {
             best_diff = diff;
@@ -295,6 +293,7 @@ unsigned int doom_keypress_cbr(unsigned int key)
             trigger_held_key(5, 180);
             return 0;
 
+        case MODULE_KEY_TOUCH_1_FINGER:
         case MODULE_KEY_TRASH:
         case MODULE_KEY_PRESS_DP:
             tap_key(KEY_ESCAPE);
