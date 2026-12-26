@@ -6,7 +6,7 @@ chocolate doom ported to the canon eos 100d (rebel sl1) DSLR camera as standalon
   <a href="https://www.youtube.com/watch?v=l4oaHzyOWMM">
     <img src="https://img.youtube.com/vi/l4oaHzyOWMM/maxresdefault.jpg" alt="Chocolate Doom for the Canon EOS 100D - proof, gameplay and installation tutorial" width="640" />
   </a>
-  <p><sub>Proof, gameplay and installation in one video &amp; Youtube (<code>l4oaHzyOWMM</code>)</sub></p>
+  <p><sub>proof, gameplay and installation in one video (by me, again) on Youtube (<code>l4oaHzyOWMM</code>)</sub></p>
 </div>
 
 
