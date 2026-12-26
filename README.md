@@ -17,7 +17,7 @@ chocolate doom ported to the canon eos 100d (rebel sl1) DSLR camera as standalon
 4. boot your camera, open the magic lantern menu, go to the **modules** tab, and enable either one module or both (side note: the more modules you enable, the longer magic lantern takes to boot).
 5. reboot the camera once, open the magic lantern menu -> **games**, and launch chocolate doom.
 
-## controls (eos 100d)
+## controls
 - **d-pad up / down**: move forward / backward
 - **d-pad left / right**: turn left / right
 - **magnify (+) / half-shutter** (if it works fine on yours): toggles 4x longer forwards+backwards movement, and 3.5x longer turning, useful for when you take turns in the game or walk through long corridors (i found it useful for the running secret in E1M1).
