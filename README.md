@@ -1,4 +1,5 @@
 # chocodoom-100d
+[![Vibe score](https://isvibecoded.com/api/badge?repo=ilfrogz/chocodoom-100d)](https://isvibecoded.com/ilfrogz/chocodoom-100d)
 
 chocolate doom ported to the canon eos 100d (rebel sl1) DSLR camera as standalone magic lantern `.mo` modules.
 
@@ -8,7 +9,6 @@ chocolate doom ported to the canon eos 100d (rebel sl1) DSLR camera as standalon
   </a>
   <p><sub>proof, gameplay and installation in one video (by me, again) on Youtube (<code>l4oaHzyOWMM</code>)</sub></p>
 </div>
-
 
 ## features
 - runs as drop-in magic lantern `.mo` modules (no custom `autoexec.bin` replacement needed)
